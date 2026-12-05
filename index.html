@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Comb Works</title><link rel="stylesheet" href="desk.css"><script type="module" src="src/app.mjs"></script></head>
+<body><header><div class="top"><b>Comb Works</b><nav><button id="save">Save bench</button><button id="reopen">Reopen</button><button id="export">Export bench</button><label class="button"><input id="open" type="file" accept=".json">Open bench</label></nav></div></header>
+<main><h1>Harness fitting</h1><p class="lead">Test the sockets, lock the wire ends, then sweep the sealed harness through a calibrated comb.</p>
+<div class="columns"><section><h2>Socket test</h2><div class="controls"><label>Tray <select id="tray"></select></label><button id="mount">Mount tray</button><span id="serial"></span></div>
+<p id="counter"></p><table class="matrix"><thead><tr><th>Wire</th><th>1</th><th>2</th><th>3</th><th>4</th></tr></thead><tbody id="matrix"></tbody></table>
+<div class="controls"><button id="scan" class="accent">Test next socket</button><button id="photo">Export tally image</button><button id="raw">Export socket reads</button></div></section>
+<section><h2>Harness bed</h2><canvas id="diagram" width="500" height="250" aria-label="Actual wires and crossings"></canvas>
+<div class="stats"><div>Side load <b id="bias"></b></div><div>Contact pairs <b id="pairs"></b></div></div>
+<div class="controls"><label>Wire <select id="wire"></select></label><label>Socket <select id="socket"></select></label><button id="lock">Lock socket</button><button id="seal" class="accent">Seal harness</button><button id="route">Export sealed route</button></div><p id="sealed"></p></section></div>
+<section class="comb"><h2>Receiving comb</h2><div class="controls"><label>Comb <select id="comb"></select></label><button id="install">Fit comb</button><button id="mark">Read next mark</button><button id="sweep">Sweep next window</button><button id="issue" class="accent">Issue slip</button><button id="slip">Export slip</button></div>
+<p id="receiver"></p><table class="out"><thead><tr><th>Window</th><th>Contact pairs</th><th>Crossing marks</th><th>Count</th></tr></thead><tbody id="windows"></tbody></table></section>
+<p id="message" role="status"></p></main></body></html>
