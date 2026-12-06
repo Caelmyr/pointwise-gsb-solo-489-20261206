@@ -1,0 +1,342 @@
+{
+  "checks": [
+    {
+      "name": "A: Standard tray mounted shows ST-463",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A: Split tray mounted shows SP-498",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A: Split reached 16/16 reads",
+      "ok": true,
+      "detail": "16 / 16 socket reads"
+    },
+    {
+      "name": "A: Split B cannot lock any of 4 sockets after A takes mouth 1",
+      "ok": true,
+      "detail": "[true, true, true, true]"
+    },
+    {
+      "name": "A: Standard reached 16/16 reads",
+      "ok": true,
+      "detail": "16 / 16 socket reads"
+    },
+    {
+      "name": "A: every Standard cell has a true read (no Unread)",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "A: A1 B4 locked, 2/4 wired",
+      "ok": true,
+      "detail": "2 / 4 wired"
+    },
+    {
+      "name": "A: matrix shows exactly two Locked cells",
+      "ok": true,
+      "detail": "[\"Locked\", \"Locked\"]"
+    },
+    {
+      "name": "A: prefix live metrics bias=4 pairs=0",
+      "ok": true,
+      "detail": "4 / 9 | 0 / 3"
+    },
+    {
+      "name": "A: localStorage Reopen restores 16 reads",
+      "ok": true,
+      "detail": "16 / 16 socket reads"
+    },
+    {
+      "name": "A: localStorage Reopen restores A1 B4",
+      "ok": true,
+      "detail": "2 / 4 wired"
+    },
+    {
+      "name": "A: handoff pack = standard, 16 reads, fit A1 then B4",
+      "ok": true,
+      "detail": "id=c5a9ea0d-f976-4e99-adbe-12797d72a949 events=18"
+    },
+    {
+      "name": "Phone: opens handoff file at 390px",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Phone: restored original tray ST-463",
+      "ok": true,
+      "detail": "ST-463"
+    },
+    {
+      "name": "Phone: restored 16 true reads",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Phone: restored locked prefix 2/4",
+      "ok": true,
+      "detail": "2 / 4 wired"
+    },
+    {
+      "name": "Phone: prefix metrics bias=4 pairs=0",
+      "ok": true,
+      "detail": "4 / 9 | 0 / 3"
+    },
+    {
+      "name": "Alpha: live net bias=9/9",
+      "ok": true,
+      "detail": "9 / 9"
+    },
+    {
+      "name": "Alpha: live net pairs=2/3",
+      "ok": true,
+      "detail": "2 / 3"
+    },
+    {
+      "name": "Alpha: all four wired before seal",
+      "ok": true,
+      "detail": "4 / 4 wired"
+    },
+    {
+      "name": "Alpha: sealed and stamped id",
+      "ok": true,
+      "detail": "c5a9ea0d-f976-4e99-adbe-12797d72a949-1.4.2.3"
+    },
+    {
+      "name": "Flat: window 1 is 0 to 3 with BC@2 count 1",
+      "ok": true,
+      "detail": "[\"0 to 3\\tBC\\t2\\t1\"]"
+    },
+    {
+      "name": "Flat reopen: first window row survives",
+      "ok": true,
+      "detail": "[\"0 to 3\\tBC\\t2\\t1\"]"
+    },
+    {
+      "name": "Flat: window 2 is 3 to 6 with BD@4 count 1",
+      "ok": true,
+      "detail": "[\"0 to 3\\tBC\\t2\\t1\", \"3 to 6\\tBD\\t4\\t1\"]"
+    },
+    {
+      "name": "Shift: edge window 0 to 1.5 is empty",
+      "ok": true,
+      "detail": "[\"0 to 1.5\\t\\u2014\\t\\u2014\\t0\"]"
+    },
+    {
+      "name": "Shift reopen: one swept window survives, cursor at window 2",
+      "ok": true,
+      "detail": "[\"0 to 1.5\\t\\u2014\\t\\u2014\\t0\"]"
+    },
+    {
+      "name": "Shift: first exceeding window 1.5 to 4.5 records BC,BD at 2,4 with count 2",
+      "ok": true,
+      "detail": "[\"0 to 1.5\\t\\u2014\\t\\u2014\\t0\", \"1.5 to 4.5\\tBC, BD\\t2, 4\\t2\"]"
+    },
+    {
+      "name": "Shift: sweep stops (next disabled) and issue enabled after first overload",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Shift slip carries parent seal, ticks 3|9, reject window 3,9 pairs BC|BD positions 2|4",
+      "ok": true,
+      "detail": "seal,comb,half_ticks,verdict,start_half,end_half,pair_count,pairs,positions\nc5a9ea0d-f976-4e99-adbe-12797d72a949-1.4.2.3,SC-3,3|9,reject,0,3,0,,\nc5a9ea0d-f976-4e99-adbe-12797d72a949-1.4.2.3,SC-3,3|9,reject,3,9,2,BC|BD,2|4"
+    },
+    {
+      "name": "Covered reopen: first real mark kept and Read next mark still available",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Covered: mark/sweep/issue all disabled while a mark cannot be located",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Phone: handoff reopened again for the second shift's true continuation",
+      "ok": true,
+      "detail": "2 / 4 wired"
+    },
+    {
+      "name": "Beta: live net bias=6/9",
+      "ok": true,
+      "detail": "6 / 9"
+    },
+    {
+      "name": "Beta: live net pairs=3/3 (triple point)",
+      "ok": true,
+      "detail": "3 / 3"
+    },
+    {
+      "name": "Beta: sealed and stamped id",
+      "ok": true,
+      "detail": "c5a9ea0d-f976-4e99-adbe-12797d72a949-1.4.3.2"
+    }
+  ],
+  "artifacts": [
+    {
+      "label": "Standard old count diagram",
+      "path": "/workspace/deliverables/images/standard-count-tally.png",
+      "suggested": "socket-tally.png",
+      "bytes": 129
+    },
+    {
+      "label": "Split old count diagram",
+      "path": "/workspace/deliverables/images/split-count-tally.png",
+      "suggested": "socket-tally.png",
+      "bytes": 129
+    },
+    {
+      "label": "Split raw 16 reads",
+      "path": "/workspace/deliverables/03-split-socket-reads-16.csv",
+      "suggested": "socket-reads.csv",
+      "bytes": 238
+    },
+    {
+      "label": "Standard raw 16 reads",
+      "path": "/workspace/deliverables/02-standard-socket-reads-16.csv",
+      "suggested": "socket-reads.csv",
+      "bytes": 238
+    },
+    {
+      "label": "Handoff work order (A1 B4 locked)",
+      "path": "/workspace/deliverables/01-handoff-prefix-A1-B4.json",
+      "suggested": "comb-bench.json",
+      "bytes": 607
+    },
+    {
+      "label": "Alpha sealed route CSV",
+      "path": "/workspace/deliverables/06-sealed-route-A1B4C2D3.csv",
+      "suggested": "sealed-harness.csv",
+      "bytes": 303
+    },
+    {
+      "label": "Adopted alpha bench JSON",
+      "path": "/workspace/deliverables/05-adopted-alpha-bench-sealed.json",
+      "suggested": "comb-bench.json",
+      "bytes": 719
+    },
+    {
+      "label": "Flat checkpoint after window 1",
+      "path": "/workspace/deliverables/checkpoints/flat-after-window1.json",
+      "suggested": "comb-bench.json",
+      "bytes": 838
+    },
+    {
+      "label": "Flat accept slip",
+      "path": "/workspace/deliverables/07-comb-flat-accept-slip.csv",
+      "suggested": "comb-slip.csv",
+      "bytes": 221
+    },
+    {
+      "label": "Flat accept bench JSON",
+      "path": "/workspace/deliverables/08-bench-flat-accept.json",
+      "suggested": "comb-bench.json",
+      "bytes": 892
+    },
+    {
+      "label": "Shift checkpoint after window 1",
+      "path": "/workspace/deliverables/checkpoints/shift-after-window1.json",
+      "suggested": "comb-bench.json",
+      "bytes": 1012
+    },
+    {
+      "label": "Shift reject slip",
+      "path": "/workspace/deliverables/10-comb-shift-reject-slip.csv",
+      "suggested": "comb-slip.csv",
+      "bytes": 222
+    },
+    {
+      "label": "Shift reject bench JSON",
+      "path": "/workspace/deliverables/11-bench-shift-reject.json",
+      "suggested": "comb-bench.json",
+      "bytes": 1066
+    },
+    {
+      "label": "Covered checkpoint after mark 1",
+      "path": "/workspace/deliverables/checkpoints/covered-after-mark1.json",
+      "suggested": "comb-bench.json",
+      "bytes": 1135
+    },
+    {
+      "label": "Covered pending bench (missing mark fact)",
+      "path": "/workspace/deliverables/13-comb-covered-missing-mark.json",
+      "suggested": "comb-bench.json",
+      "bytes": 1161
+    },
+    {
+      "label": "Beta sealed route CSV",
+      "path": "/workspace/deliverables/15-sealed-route-beta-A1B4C3D2.csv",
+      "suggested": "sealed-harness.csv",
+      "bytes": 303
+    },
+    {
+      "label": "Beta plan bench JSON",
+      "path": "/workspace/deliverables/14-beta-plan-bench-sealed.json",
+      "suggested": "comb-bench.json",
+      "bytes": 719
+    }
+  ],
+  "console": [],
+  "page_errors": [],
+  "split_matrix_dom": [
+    [
+      "Open|open",
+      "Closed|stop",
+      "Closed|stop",
+      "Closed|stop"
+    ],
+    [
+      "Open|open",
+      "Closed|stop",
+      "Closed|stop",
+      "Closed|stop"
+    ],
+    [
+      "Closed|stop",
+      "Open|open",
+      "Open|open",
+      "Closed|stop"
+    ],
+    [
+      "Closed|stop",
+      "Open|open",
+      "Open|open",
+      "Open|open"
+    ]
+  ],
+  "standard_matrix_dom": [
+    [
+      "Open|open",
+      "Closed|stop",
+      "Closed|stop",
+      "Closed|stop"
+    ],
+    [
+      "Closed|stop",
+      "Closed|stop",
+      "Closed|stop",
+      "Open|open"
+    ],
+    [
+      "Closed|stop",
+      "Open|open",
+      "Open|open",
+      "Closed|stop"
+    ],
+    [
+      "Open|open",
+      "Open|open",
+      "Open|open",
+      "Closed|stop"
+    ]
+  ],
+  "local_storage_pack_len": 607,
+  "bench_id": "c5a9ea0d-f976-4e99-adbe-12797d72a949",
+  "alpha_seal": "c5a9ea0d-f976-4e99-adbe-12797d72a949-1.4.2.3",
+  "beta_seal": "c5a9ea0d-f976-4e99-adbe-12797d72a949-1.4.3.2",
+  "failures": []
+}

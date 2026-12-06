@@ -1,0 +1,279 @@
+{
+  "benchId": "c5a9ea0d-f976-4e99-adbe-12797d72a949",
+  "prefixEnds": [
+    1,
+    4,
+    null,
+    null
+  ],
+  "hardLimits": {
+    "bias": 9,
+    "pairs": 3
+  },
+  "orderings": [
+    {
+      "plan": "alpha",
+      "order": "C->2 then D->3",
+      "sequence": [
+        [
+          "fit",
+          2,
+          1
+        ],
+        [
+          "fit",
+          3,
+          2
+        ]
+      ],
+      "steps": [
+        {
+          "event": [
+            "fit",
+            2,
+            1
+          ],
+          "legal": true
+        },
+        {
+          "event": [
+            "fit",
+            3,
+            2
+          ],
+          "legal": true
+        }
+      ],
+      "allLegal": true,
+      "ends": [
+        1,
+        4,
+        2,
+        3
+      ],
+      "sealId": "c5a9ea0d-f976-4e99-adbe-12797d72a949-1.4.2.3",
+      "bias": 9,
+      "pairs": 2,
+      "crossings": [
+        {
+          "pair": "BC",
+          "x": "2",
+          "at": {
+            "n": 2,
+            "d": 1
+          }
+        },
+        {
+          "pair": "BD",
+          "x": "4",
+          "at": {
+            "n": 4,
+            "d": 1
+          }
+        }
+      ]
+    },
+    {
+      "plan": "alpha",
+      "order": "D->3 then C->2",
+      "sequence": [
+        [
+          "fit",
+          3,
+          2
+        ],
+        [
+          "fit",
+          2,
+          1
+        ]
+      ],
+      "steps": [
+        {
+          "event": [
+            "fit",
+            3,
+            2
+          ],
+          "legal": true
+        },
+        {
+          "event": [
+            "fit",
+            2,
+            1
+          ],
+          "legal": true
+        }
+      ],
+      "allLegal": true,
+      "ends": [
+        1,
+        4,
+        2,
+        3
+      ],
+      "sealId": "c5a9ea0d-f976-4e99-adbe-12797d72a949-1.4.2.3",
+      "bias": 9,
+      "pairs": 2,
+      "crossings": [
+        {
+          "pair": "BC",
+          "x": "2",
+          "at": {
+            "n": 2,
+            "d": 1
+          }
+        },
+        {
+          "pair": "BD",
+          "x": "4",
+          "at": {
+            "n": 4,
+            "d": 1
+          }
+        }
+      ]
+    },
+    {
+      "plan": "beta",
+      "order": "C->3 then D->2",
+      "sequence": [
+        [
+          "fit",
+          2,
+          2
+        ],
+        [
+          "fit",
+          3,
+          1
+        ]
+      ],
+      "steps": [
+        {
+          "event": [
+            "fit",
+            2,
+            2
+          ],
+          "legal": true
+        },
+        {
+          "event": [
+            "fit",
+            3,
+            1
+          ],
+          "legal": true
+        }
+      ],
+      "allLegal": true,
+      "ends": [
+        1,
+        4,
+        3,
+        2
+      ],
+      "sealId": "c5a9ea0d-f976-4e99-adbe-12797d72a949-1.4.3.2",
+      "bias": 6,
+      "pairs": 3,
+      "crossings": [
+        {
+          "pair": "BC",
+          "x": "3",
+          "at": {
+            "n": 3,
+            "d": 1
+          }
+        },
+        {
+          "pair": "BD",
+          "x": "3",
+          "at": {
+            "n": 3,
+            "d": 1
+          }
+        },
+        {
+          "pair": "CD",
+          "x": "3",
+          "at": {
+            "n": 3,
+            "d": 1
+          }
+        }
+      ]
+    },
+    {
+      "plan": "beta",
+      "order": "D->2 then C->3",
+      "sequence": [
+        [
+          "fit",
+          3,
+          1
+        ],
+        [
+          "fit",
+          2,
+          2
+        ]
+      ],
+      "steps": [
+        {
+          "event": [
+            "fit",
+            3,
+            1
+          ],
+          "legal": true
+        },
+        {
+          "event": [
+            "fit",
+            2,
+            2
+          ],
+          "legal": true
+        }
+      ],
+      "allLegal": true,
+      "ends": [
+        1,
+        4,
+        3,
+        2
+      ],
+      "sealId": "c5a9ea0d-f976-4e99-adbe-12797d72a949-1.4.3.2",
+      "bias": 6,
+      "pairs": 3,
+      "crossings": [
+        {
+          "pair": "BC",
+          "x": "3",
+          "at": {
+            "n": 3,
+            "d": 1
+          }
+        },
+        {
+          "pair": "BD",
+          "x": "3",
+          "at": {
+            "n": 3,
+            "d": 1
+          }
+        },
+        {
+          "pair": "CD",
+          "x": "3",
+          "at": {
+            "n": 3,
+            "d": 1
+          }
+        }
+      ]
+    }
+  ]
+}

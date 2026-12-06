@@ -1,0 +1,142 @@
+{
+  "title": "Split tray SP-498: two named cores contest the only open first socket",
+  "tray": {
+    "name": "Split tray",
+    "serial": "SP-498",
+    "masks": [
+      1,
+      1,
+      6,
+      14
+    ]
+  },
+  "masks": [
+    1,
+    1,
+    6,
+    14
+  ],
+  "matrix": [
+    {
+      "wire": "A",
+      "mouth": 1,
+      "opens": true
+    },
+    {
+      "wire": "A",
+      "mouth": 2,
+      "opens": false
+    },
+    {
+      "wire": "A",
+      "mouth": 3,
+      "opens": false
+    },
+    {
+      "wire": "A",
+      "mouth": 4,
+      "opens": false
+    },
+    {
+      "wire": "B",
+      "mouth": 1,
+      "opens": true
+    },
+    {
+      "wire": "B",
+      "mouth": 2,
+      "opens": false
+    },
+    {
+      "wire": "B",
+      "mouth": 3,
+      "opens": false
+    },
+    {
+      "wire": "B",
+      "mouth": 4,
+      "opens": false
+    },
+    {
+      "wire": "C",
+      "mouth": 1,
+      "opens": false
+    },
+    {
+      "wire": "C",
+      "mouth": 2,
+      "opens": true
+    },
+    {
+      "wire": "C",
+      "mouth": 3,
+      "opens": true
+    },
+    {
+      "wire": "C",
+      "mouth": 4,
+      "opens": false
+    },
+    {
+      "wire": "D",
+      "mouth": 1,
+      "opens": false
+    },
+    {
+      "wire": "D",
+      "mouth": 2,
+      "opens": true
+    },
+    {
+      "wire": "D",
+      "mouth": 3,
+      "opens": true
+    },
+    {
+      "wire": "D",
+      "mouth": 4,
+      "opens": true
+    }
+  ],
+  "tallies": [
+    [
+      1,
+      1,
+      2,
+      3
+    ],
+    [
+      2,
+      2,
+      2,
+      1
+    ]
+  ],
+  "afterLock": {
+    "A": "mouth 1 (fit event fit,0,0 on 16 true reads)"
+  },
+  "B_canFit_each_mouth": [
+    {
+      "mouth": 1,
+      "canFitB": false
+    },
+    {
+      "mouth": 2,
+      "canFitB": false
+    },
+    {
+      "mouth": 3,
+      "canFitB": false
+    },
+    {
+      "mouth": 4,
+      "canFitB": false
+    }
+  ],
+  "obstruction": "A opens only at mouth 1 (mask 1 bit0); B also opens only at mouth 1 (mask 1 bit0). With one wire per hole and one hole per wire, A and B cannot both be placed: after A takes mouth 1, B has zero legal sockets (its mouth-1 cell is open but the hole is occupied; mouths 2-4 cells are closed). This is a Hall obstruction on the original matrix, not a missing read: all 16 SP-498 cells were truly probed (03-split-socket-reads-16.csv). Verify against masks [1,1,6,14] and rows SP-498,A,1,1 / SP-498,B,1,1.",
+  "evidence_files": [
+    "03-split-socket-reads-16.csv",
+    "images/split-count-tally.png",
+    "images/split-contention.png"
+  ]
+}

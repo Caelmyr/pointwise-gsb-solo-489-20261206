@@ -1,0 +1,360 @@
+{
+  "hardLimits": {
+    "bias": 9,
+    "pairs": 3
+  },
+  "weights": [
+    1,
+    2,
+    4,
+    1
+  ],
+  "plans": {
+    "alpha": {
+      "ends": [
+        1,
+        4,
+        2,
+        3
+      ],
+      "bias": 9,
+      "pairs": 2
+    },
+    "beta": {
+      "ends": [
+        1,
+        4,
+        3,
+        2
+      ],
+      "bias": 6,
+      "pairs": 3
+    }
+  },
+  "cases": [
+    {
+      "shift": "少压叠 (fewer overlaps)",
+      "tighten": {
+        "pairs": 2
+      },
+      "alpha": {
+        "source": "ST-463",
+        "id": "c5a9ea0d-f976-4e99-adbe-12797d72a949-1.4.2.3",
+        "ends": [
+          0,
+          3,
+          1,
+          2
+        ],
+        "bias": 9,
+        "pairs": 2,
+        "crossings": [
+          {
+            "left": 1,
+            "right": 2,
+            "x": {
+              "n": 2,
+              "d": 1
+            }
+          },
+          {
+            "left": 1,
+            "right": 3,
+            "x": {
+              "n": 4,
+              "d": 1
+            }
+          }
+        ]
+      },
+      "beta": {
+        "source": "ST-463",
+        "id": "c5a9ea0d-f976-4e99-adbe-12797d72a949-1.4.3.2",
+        "ends": [
+          0,
+          3,
+          2,
+          1
+        ],
+        "bias": 6,
+        "pairs": 3,
+        "crossings": [
+          {
+            "left": 1,
+            "right": 2,
+            "x": {
+              "n": 3,
+              "d": 1
+            }
+          },
+          {
+            "left": 1,
+            "right": 3,
+            "x": {
+              "n": 3,
+              "d": 1
+            }
+          },
+          {
+            "left": 2,
+            "right": 3,
+            "x": {
+              "n": 3,
+              "d": 1
+            }
+          }
+        ]
+      },
+      "expectPlan": "alpha",
+      "note": "pairs cap tightened 3->2: alpha 2 passes exactly; beta triple 3 fails",
+      "feasible": {
+        "alpha": true,
+        "beta": false
+      },
+      "adoptable": "alpha"
+    },
+    {
+      "shift": "保偏载 (preserve bias)",
+      "tighten": {
+        "bias": 6
+      },
+      "alpha": {
+        "source": "ST-463",
+        "id": "c5a9ea0d-f976-4e99-adbe-12797d72a949-1.4.2.3",
+        "ends": [
+          0,
+          3,
+          1,
+          2
+        ],
+        "bias": 9,
+        "pairs": 2,
+        "crossings": [
+          {
+            "left": 1,
+            "right": 2,
+            "x": {
+              "n": 2,
+              "d": 1
+            }
+          },
+          {
+            "left": 1,
+            "right": 3,
+            "x": {
+              "n": 4,
+              "d": 1
+            }
+          }
+        ]
+      },
+      "beta": {
+        "source": "ST-463",
+        "id": "c5a9ea0d-f976-4e99-adbe-12797d72a949-1.4.3.2",
+        "ends": [
+          0,
+          3,
+          2,
+          1
+        ],
+        "bias": 6,
+        "pairs": 3,
+        "crossings": [
+          {
+            "left": 1,
+            "right": 2,
+            "x": {
+              "n": 3,
+              "d": 1
+            }
+          },
+          {
+            "left": 1,
+            "right": 3,
+            "x": {
+              "n": 3,
+              "d": 1
+            }
+          },
+          {
+            "left": 2,
+            "right": 3,
+            "x": {
+              "n": 3,
+              "d": 1
+            }
+          }
+        ]
+      },
+      "expectPlan": "beta",
+      "note": "bias cap tightened 9->6: beta 6 passes exactly; alpha 9 fails",
+      "feasible": {
+        "alpha": false,
+        "beta": true
+      },
+      "adoptable": "beta"
+    },
+    {
+      "shift": "过紧: pairs<=1",
+      "tighten": {
+        "pairs": 1
+      },
+      "alpha": {
+        "source": "ST-463",
+        "id": "c5a9ea0d-f976-4e99-adbe-12797d72a949-1.4.2.3",
+        "ends": [
+          0,
+          3,
+          1,
+          2
+        ],
+        "bias": 9,
+        "pairs": 2,
+        "crossings": [
+          {
+            "left": 1,
+            "right": 2,
+            "x": {
+              "n": 2,
+              "d": 1
+            }
+          },
+          {
+            "left": 1,
+            "right": 3,
+            "x": {
+              "n": 4,
+              "d": 1
+            }
+          }
+        ]
+      },
+      "beta": {
+        "source": "ST-463",
+        "id": "c5a9ea0d-f976-4e99-adbe-12797d72a949-1.4.3.2",
+        "ends": [
+          0,
+          3,
+          2,
+          1
+        ],
+        "bias": 6,
+        "pairs": 3,
+        "crossings": [
+          {
+            "left": 1,
+            "right": 2,
+            "x": {
+              "n": 3,
+              "d": 1
+            }
+          },
+          {
+            "left": 1,
+            "right": 3,
+            "x": {
+              "n": 3,
+              "d": 1
+            }
+          },
+          {
+            "left": 2,
+            "right": 3,
+            "x": {
+              "n": 3,
+              "d": 1
+            }
+          }
+        ]
+      },
+      "expectPlan": null,
+      "note": "neither continuation reaches <=1 pair; keep A1/B4 prefix unsealed",
+      "feasible": {
+        "alpha": false,
+        "beta": false
+      },
+      "adoptable": null
+    },
+    {
+      "shift": "过紧: bias<=5",
+      "tighten": {
+        "bias": 5
+      },
+      "alpha": {
+        "source": "ST-463",
+        "id": "c5a9ea0d-f976-4e99-adbe-12797d72a949-1.4.2.3",
+        "ends": [
+          0,
+          3,
+          1,
+          2
+        ],
+        "bias": 9,
+        "pairs": 2,
+        "crossings": [
+          {
+            "left": 1,
+            "right": 2,
+            "x": {
+              "n": 2,
+              "d": 1
+            }
+          },
+          {
+            "left": 1,
+            "right": 3,
+            "x": {
+              "n": 4,
+              "d": 1
+            }
+          }
+        ]
+      },
+      "beta": {
+        "source": "ST-463",
+        "id": "c5a9ea0d-f976-4e99-adbe-12797d72a949-1.4.3.2",
+        "ends": [
+          0,
+          3,
+          2,
+          1
+        ],
+        "bias": 6,
+        "pairs": 3,
+        "crossings": [
+          {
+            "left": 1,
+            "right": 2,
+            "x": {
+              "n": 3,
+              "d": 1
+            }
+          },
+          {
+            "left": 1,
+            "right": 3,
+            "x": {
+              "n": 3,
+              "d": 1
+            }
+          },
+          {
+            "left": 2,
+            "right": 3,
+            "x": {
+              "n": 3,
+              "d": 1
+            }
+          }
+        ]
+      },
+      "expectPlan": null,
+      "note": "alpha 9 and beta 6 both exceed; no complete continuation",
+      "feasible": {
+        "alpha": false,
+        "beta": false
+      },
+      "adoptable": null
+    }
+  ]
+}
